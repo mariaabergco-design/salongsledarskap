@@ -321,7 +321,7 @@ BEGIN:VEVENT
 UID:advanced-2027-01-28@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270128T120000
-DTEND;TZID=Europe/Stockholm:20270128T150000
+DTEND;TZID=Europe/Stockholm:20270128T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -335,7 +335,7 @@ BEGIN:VEVENT
 UID:advanced-2027-02-25@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270225T120000
-DTEND;TZID=Europe/Stockholm:20270225T150000
+DTEND;TZID=Europe/Stockholm:20270225T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -349,7 +349,7 @@ BEGIN:VEVENT
 UID:advanced-2027-03-25@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270325T120000
-DTEND;TZID=Europe/Stockholm:20270325T150000
+DTEND;TZID=Europe/Stockholm:20270325T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -363,7 +363,7 @@ BEGIN:VEVENT
 UID:advanced-2027-05-03@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270503T120000
-DTEND;TZID=Europe/Stockholm:20270503T150000
+DTEND;TZID=Europe/Stockholm:20270503T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -377,7 +377,7 @@ BEGIN:VEVENT
 UID:advanced-2027-05-27@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270527T120000
-DTEND;TZID=Europe/Stockholm:20270527T150000
+DTEND;TZID=Europe/Stockholm:20270527T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -391,7 +391,7 @@ BEGIN:VEVENT
 UID:advanced-2027-06-28@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270628T120000
-DTEND;TZID=Europe/Stockholm:20270628T150000
+DTEND;TZID=Europe/Stockholm:20270628T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -405,7 +405,7 @@ BEGIN:VEVENT
 UID:advanced-2027-08-12@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270812T120000
-DTEND;TZID=Europe/Stockholm:20270812T150000
+DTEND;TZID=Europe/Stockholm:20270812T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -419,7 +419,7 @@ BEGIN:VEVENT
 UID:advanced-2027-09-30@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270930T120000
-DTEND;TZID=Europe/Stockholm:20270930T150000
+DTEND;TZID=Europe/Stockholm:20270930T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -433,7 +433,7 @@ BEGIN:VEVENT
 UID:advanced-2027-10-28@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20271028T120000
-DTEND;TZID=Europe/Stockholm:20271028T150000
+DTEND;TZID=Europe/Stockholm:20271028T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -447,7 +447,7 @@ BEGIN:VEVENT
 UID:advanced-2027-11-25@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20271125T120000
-DTEND;TZID=Europe/Stockholm:20271125T150000
+DTEND;TZID=Europe/Stockholm:20271125T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -461,7 +461,7 @@ BEGIN:VEVENT
 UID:advanced-2027-12-16@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20271216T120000
-DTEND;TZID=Europe/Stockholm:20271216T150000
+DTEND;TZID=Europe/Stockholm:20271216T143000
 SUMMARY:Gruppcoaching Advanced · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt
  1XaVNfOqMRam2Vg.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
