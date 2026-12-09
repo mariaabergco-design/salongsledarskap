@@ -22,7 +22,7 @@ STAMP = "20261029T120000Z"
 
 PROGRAM = {
     "Mastermind": ("mastermind", "Mastermind 2027"),
-    "Mastermind Advanced": ("advanced", "Mastermind Advanced 2027"),
+    "Gruppcoaching Advanced": ("advanced", "Gruppcoaching Advanced 2027"),
     "Rådgivningstimme": ("radgivningstimme", "Rådgivningstimme 2027"),
     "Gruppcoaching": ("gruppcoaching", "Gruppcoaching våren 2027"),
 }
@@ -74,7 +74,7 @@ def fold(line):
 
 def las_sidan():
     s = open(SIDA, encoding="utf-8").read()
-    zoom = dict(re.findall(r'"(Mastermind Advanced|Mastermind|Rådgivningstimme|Gruppcoaching)": "(https://[^"]+)"', s))
+    zoom = dict(re.findall(r'"(Gruppcoaching Advanced|Mastermind|Rådgivningstimme|Gruppcoaching)": "(https://[^"]+)"', s))
     rader = []
     for m in re.finditer(r"<tr ([^>]*data-date[^>]*)>", s):
         a = dict(re.findall(r'data-(\w+)="([^"]*)"', m.group(1)))
@@ -95,7 +95,7 @@ def kalender(namn, handelser):
 
 
 # Program som inte ingår i alla.ics (Advanced är bara för inbjudna)
-EGNA = {"Mastermind Advanced"}
+EGNA = {"Gruppcoaching Advanced"}
 
 
 def handelse(r, zoom):
@@ -119,8 +119,8 @@ def handelse(r, zoom):
 
 # Bokstäver för kalenderväljaren på sidan: en fil per kombination i kalender/val/
 KOD = {"Mastermind": "m", "Gruppcoaching": "g", "Rådgivningstimme": "r",
-       "Boot Camp": "b", "Mastermind Advanced": "a", "Boot Camp oktober": "o"}
-ORDNING = ["Mastermind", "Gruppcoaching", "Rådgivningstimme", "Boot Camp", "Mastermind Advanced",
+       "Boot Camp": "b", "Gruppcoaching Advanced": "a", "Boot Camp oktober": "o"}
+ORDNING = ["Mastermind", "Gruppcoaching", "Rådgivningstimme", "Boot Camp", "Gruppcoaching Advanced",
            "Boot Camp oktober"]
 VISNING = {"Boot Camp oktober": "Save the date: Boot Camp i oktober"}
 
