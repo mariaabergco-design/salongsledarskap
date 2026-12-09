@@ -96,6 +96,9 @@
   .next .label { font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
   .next .what { font-family: var(--display); font-size: 22px; font-weight: 600; line-height: 1.2; }
   .next .when { color: var(--muted); font-size: 14px; }
+  .week-title { margin: 28px 0 14px; }
+  .week-none { color: var(--muted); margin: 0 0 12px; }
+  #week-list .next + .next { margin-top: 12px; }
 
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 18px; }
   .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; text-decoration: none; display: block; transition: border-color .15s, transform .15s; }
@@ -266,6 +269,9 @@
 <main class="wrap">
 
   <section id="oversikt">
+    <h2 class="week-title">Vad händer denna vecka</h2>
+    <p class="week-none" id="week-none" hidden>Inget inbokat den här veckan. Nästa tillfälle är:</p>
+    <div id="week-list"></div>
     <div class="next" id="next" hidden>
       <div class="cal"><b id="next-mon"></b><span id="next-day"></span></div>
       <div>
@@ -530,19 +536,35 @@
     else if (!seenC[c.dataset.t]) { seenC[c.dataset.t] = 1; c.classList.add("nxt"); }
   });
 
-  // Nästa tillfälle överst, oavsett typ
-  var next = rows.filter(function (r) { return parse(r.dataset.date) >= today; })
-    .sort(function (a, b) { return (a.dataset.date + a.dataset.start).localeCompare(b.dataset.date + b.dataset.start); })[0];
-  if (next) {
-    var d = parse(next.dataset.date);
-    document.getElementById("next-mon").textContent = MAN[d.getMonth()];
-    document.getElementById("next-day").textContent = d.getDate();
-    document.getElementById("next-what").textContent = next.dataset.titel;
+  // Vad händer denna vecka (måndag–söndag). Finns inget, visas nästa tillfälle.
+  var tpl = document.getElementById("next");
+  function fyll(box, r, label) {
+    var d = parse(r.dataset.date);
+    box.querySelector(".cal b").textContent = MAN[d.getMonth()];
+    box.querySelector(".cal span").textContent = d.getDate();
+    box.querySelector(".label").textContent = label;
+    box.querySelector(".what").textContent = r.dataset.titel;
     var dag = DAG[d.getDay()];
-    document.getElementById("next-when").textContent = dag.charAt(0).toUpperCase() + dag.slice(1) + " " + d.getDate() + " " + MANL[d.getMonth()] + ", kl. " + next.dataset.start.replace(":", ".") + "–" + next.dataset.slut.replace(":", ".");
-    document.getElementById("next-link").href = "#" + IDS[next.dataset.typ];
-    document.getElementById("next").hidden = false;
+    box.querySelector(".when").textContent = dag.charAt(0).toUpperCase() + dag.slice(1) + " " + d.getDate() + " " + MANL[d.getMonth()] + ", kl. " + r.dataset.start.replace(":", ".") + "–" + r.dataset.slut.replace(":", ".");
+    box.querySelector(".btn").href = "#" + IDS[r.dataset.typ];
+    box.removeAttribute("id");
+    box.querySelectorAll("[id]").forEach(function (e) { e.removeAttribute("id"); });
+    box.hidden = false;
+    return box;
   }
+  var kommande = rows.filter(function (r) { return parse(r.dataset.date) >= today; })
+    .sort(function (a, b) { return (a.dataset.date + a.dataset.start).localeCompare(b.dataset.date + b.dataset.start); });
+  var man = new Date(today); man.setDate(today.getDate() - ((today.getDay() + 6) % 7));
+  var son = new Date(man); son.setDate(man.getDate() + 6);
+  var vecka = kommande.filter(function (r) { return parse(r.dataset.date) <= son; });
+  var lista = document.getElementById("week-list");
+  if (vecka.length) {
+    vecka.forEach(function (r) { lista.appendChild(fyll(tpl.cloneNode(true), r, "Denna vecka")); });
+  } else if (kommande.length) {
+    document.getElementById("week-none").hidden = false;
+    lista.appendChild(fyll(tpl.cloneNode(true), kommande[0], "Nästa tillfälle"));
+  }
+  tpl.remove();
 
   // Prenumerera på kalendern i Google Kalender, iPhone eller Outlook.
   // Filerna i /kalender byggs från tabellerna med scripts/bygg-mastermind-kalender.py.
