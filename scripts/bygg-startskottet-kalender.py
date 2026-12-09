@@ -19,13 +19,14 @@ ADRESS = "https://startskottet.vercel.app"
 
 def main():
     s = open(SIDA, encoding="utf-8").read()
-    datum = re.findall(r'<tr data-date="(\d{4}-\d{2}-\d{2})">', s)
+    rader = re.findall(r'<tr data-date="(\d{4}-\d{2}-\d{2})">.*?<td>(\d{2})\.(\d{2})–(\d{2})\.(\d{2})</td>', s)
+    datum = [r[0] for r in rader]
     h = []
-    for i, d in enumerate(datum, 1):
+    for i, (d, h1, m1, h2, m2) in enumerate(rader, 1):
         dag = d.replace("-", "")
         h.append(["BEGIN:VEVENT", f"UID:startskottet-{d}@startskottet", f"DTSTAMP:{mm.STAMP}",
-                  f"DTSTART;TZID=Europe/Stockholm:{dag}T123000",
-                  f"DTEND;TZID=Europe/Stockholm:{dag}T140000",
+                  f"DTSTART;TZID=Europe/Stockholm:{dag}T{h1}{m1}00",
+                  f"DTEND;TZID=Europe/Stockholm:{dag}T{h2}{m2}00",
                   "SUMMARY:" + mm.esc(f"Startskottet: gruppcoaching {i} av {len(datum)} · Åberg & Co"),
                   "DESCRIPTION:" + mm.esc("Gruppcoaching på Zoom. Zoom-länken får du när du har anmält dig.\nProgrammet: " + ADRESS),
                   "LOCATION:Zoom", "END:VEVENT"])

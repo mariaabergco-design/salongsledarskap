@@ -179,20 +179,6 @@ URL:https://us06web.zoom.us/j/85055098578?pwd=v8zQ0cRPHoDSDYt1XaVNfOqMRam2V
  g.1
 END:VEVENT
 BEGIN:VEVENT
-UID:gruppcoaching-2027-01-08@mastermind-varen27
-DTSTAMP:20261029T120000Z
-DTSTART;TZID=Europe/Stockholm:20270108T090000
-DTEND;TZID=Europe/Stockholm:20270108T103000
-SUMMARY:Gruppcoaching: Veckostruktur – 8 · Åberg & Co
-DESCRIPTION:Zoom: https://us06web.zoom.us/j/81692710516?pwd=aybzZj8gfAaZnpQ
- bWRzLHGXFOjhMxj.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
- aren27.vercel.app
-LOCATION:https://us06web.zoom.us/j/81692710516?pwd=aybzZj8gfAaZnpQbWRzLHGXF
- OjhMxj.1
-URL:https://us06web.zoom.us/j/81692710516?pwd=aybzZj8gfAaZnpQbWRzLHGXFOjhMx
- j.1
-END:VEVENT
-BEGIN:VEVENT
 UID:gruppcoaching-2027-01-29@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270129T090000
@@ -291,10 +277,10 @@ URL:https://us06web.zoom.us/j/81692710516?pwd=aybzZj8gfAaZnpQbWRzLHGXFOjhMx
  j.1
 END:VEVENT
 BEGIN:VEVENT
-UID:gruppcoaching-2027-05-07@mastermind-varen27
+UID:gruppcoaching-2027-05-03@mastermind-varen27
 DTSTAMP:20261029T120000Z
-DTSTART;TZID=Europe/Stockholm:20270507T090000
-DTEND;TZID=Europe/Stockholm:20270507T103000
+DTSTART;TZID=Europe/Stockholm:20270503T100000
+DTEND;TZID=Europe/Stockholm:20270503T113000
 SUMMARY:Gruppcoaching: Självbestämmandeteorin 4–5 · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/81692710516?pwd=aybzZj8gfAaZnpQ
  bWRzLHGXFOjhMxj.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
@@ -351,20 +337,6 @@ UID:radgivningstimme-2027-01-28@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270128T090000
 DTEND;TZID=Europe/Stockholm:20270128T100000
-SUMMARY:Rådgivningstimme · Åberg & Co
-DESCRIPTION:Zoom: https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaU
- R1Sx2vOZOQlcpeu.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
- aren27.vercel.app
-LOCATION:https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaUR1Sx2vOZO
- Qlcpeu.1
-URL:https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaUR1Sx2vOZOQlcpe
- u.1
-END:VEVENT
-BEGIN:VEVENT
-UID:radgivningstimme-2027-02-18@mastermind-varen27
-DTSTAMP:20261029T120000Z
-DTSTART;TZID=Europe/Stockholm:20270218T090000
-DTEND;TZID=Europe/Stockholm:20270218T100000
 SUMMARY:Rådgivningstimme · Åberg & Co
 DESCRIPTION:Zoom: https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaU
  R1Sx2vOZOQlcpeu.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v

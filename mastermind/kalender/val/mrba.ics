@@ -194,20 +194,6 @@ URL:https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaUR1Sx2vOZOQlcpe
  u.1
 END:VEVENT
 BEGIN:VEVENT
-UID:radgivningstimme-2027-02-18@mastermind-varen27
-DTSTAMP:20261029T120000Z
-DTSTART;TZID=Europe/Stockholm:20270218T090000
-DTEND;TZID=Europe/Stockholm:20270218T100000
-SUMMARY:Rådgivningstimme · Åberg & Co
-DESCRIPTION:Zoom: https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaU
- R1Sx2vOZOQlcpeu.1\nLösenkod: mastermind\nProgrammet: https://mastermind-v
- aren27.vercel.app
-LOCATION:https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaUR1Sx2vOZO
- Qlcpeu.1
-URL:https://us06web.zoom.us/j/88920499498?pwd=fQ2zdkBXHtbTIaUR1Sx2vOZOQlcpe
- u.1
-END:VEVENT
-BEGIN:VEVENT
 UID:radgivningstimme-2027-03-15@mastermind-varen27
 DTSTAMP:20261029T120000Z
 DTSTART;TZID=Europe/Stockholm:20270315T090000
